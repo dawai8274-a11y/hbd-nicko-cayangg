@@ -1,0 +1,12 @@
+# Unused raw source files & archives (keep deploy lightweight for Vercel)
+*.zip
+vidssave.com*.mp3
+videoframe_6841.png
+poto/21ca9fe4-a7fb-4e9f-ac8b-a146915e6f1d.png
+poto/7d6d43dd-ea75-4a91-81c5-600e646182f1.png
+poto/b41eaf3c-6578-4ef7-86c6-5125ba9d3729.png
+poto/f485f1a5-a410-4f50-ad24-cd8c1f122476.png
+birthday_scrapbook_21st/
+scrapbook_assets_stickers/
+.DS_Store
+Thumbs.db
